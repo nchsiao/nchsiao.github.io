@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeHelp 全端工程師訓練營申請</title>
+<style>
+  /* Windows 2000 風格 */
+  :root { color-scheme: light; --desk:#3a6ea5; --face:#d4d0c8; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:1rem .75rem 4rem; background:var(--desk); color:#000; line-height:1.85;
+         font-family:Tahoma,"MingLiU","PMingLiU","Microsoft JhengHei",sans-serif; }
+  header, section, footer { max-width:46rem; margin:0 auto 1.25rem; background:var(--face); padding:3px;
+         border:2px solid; border-color:#fff #404040 #404040 #fff; }
+  main { display:block; }
+  h1, h2 { margin:0 0 3px; padding:.2rem .5rem; font-size:1rem; color:#fff; display:flex; justify-content:space-between; gap:.5rem;
+           background:linear-gradient(90deg,#0a246a,#a6caf0); }
+  h1::after, h2::after { content:"_ □ ×"; background:var(--face); color:#000; padding:0 .35rem; font-size:.8rem; white-space:nowrap; align-self:center; }
+  .body { background:#fff; padding:.75rem 1rem; border:2px solid; border-color:#808080 #fff #fff #808080; }
+  h3 { font-size:1rem; margin-bottom:0; }
+  a { color:#0000ee; } a:visited { color:#551a8b; }
+  
+  @keyframes run { to { transform:translateX(-100%); } }
+  @media (prefers-reduced-motion:reduce) { .marquee span { animation:none; padding:0; white-space:normal; } }
+  footer { text-align:center; font-size:.85rem; }
+  
+  /* 個人網站風：星空背景、彩虹線、閃爍 NEW */
+  body { background-color:#000040;
+         background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ff9 1px,transparent 1.5px);
+         background-size:90px 90px,140px 140px; background-position:0 0,40px 60px; }
+  .rainbow { max-width:46rem; height:6px; margin:0 auto 1.25rem;
+         background:linear-gradient(90deg,red,orange,yellow,lime,cyan,blue,magenta); }
+.jobexperieces { color:#d00; background:#ff0; font:bold .9rem Arial,sans-serif; padding:.1rem .3rem; animation:blink 1s steps(1) infinite; }  @keyframes blink { 50% { visibility:hidden; } }
+  @media (prefers-reduced-motion:reduce) { .new { animation:none; } }
+
+  /* 人生跑馬燈 */
+  .marquee { overflow:hidden; white-space:nowrap; background:#000; color:#0f0; }
+  .marquee span { display:inline-block; padding-left:100%; animation:run 18s linear infinite; }
+  .marquee:hover span { animation-play-state:paused; }
+  .marquee.second { background:#ff0; color:#c00; font-weight:bold; margin-top:4px; }
+  .marquee.second span { animation-direction:reverse; }
+
+  /* 分頁籤 */
+  main { max-width:46rem; margin:0 auto; padding:0; }
+  main input[name=tab] { position:absolute; opacity:0; }
+  .tabs { display:flex; flex-wrap:wrap; gap:2px; margin-bottom:6px; }
+  .tabs label { cursor:pointer; padding:.3rem .9rem; background:var(--face); border:2px solid; border-color:#fff #404040 #404040 #fff; border-radius:4px 4px 0 0; }
+  main section, main .rainbow { display:none; }
+  #t1:checked ~ #q1,
+  #t2:checked ~ #q2,
+  #t3:checked ~ #q3,
+  #t4:checked ~ #q4,
+  #t5:checked ~ #q5,
+  #t6:checked ~ #q6,
+  #t7:checked ~ #q7 { display:block; }
+  #t1:checked ~ .tabs label[for=t1],
+  #t2:checked ~ .tabs label[for=t2],
+  #t3:checked ~ .tabs label[for=t3],
+  #t4:checked ~ .tabs label[for=t4],
+  #t5:checked ~ .tabs label[for=t5],
+  #t6:checked ~ .tabs label[for=t6],
+  #t7:checked ~ .tabs label[for=t7] { background:#0a246a; color:#fff; font-weight:bold; }
+  #t1:focus-visible ~ .tabs label[for=t1],
+  #t2:focus-visible ~ .tabs label[for=t2],
+  #t3:focus-visible ~ .tabs label[for=t3],
+  #t4:focus-visible ~ .tabs label[for=t4],
+  #t5:focus-visible ~ .tabs label[for=t5],
+  #t6:focus-visible ~ .tabs label[for=t6],
+  #t7:focus-visible ~ .tabs label[for=t7] { outline:2px dashed #ff0; }
+
+   /* 我的重點樣式 */
+  .key { color:#0a246a; font-weight:bold; text-decoration:underline; }
+</style>
+</head>
+<body>
+<header>
+  <h1>WeHelp 全端工程師訓練營申請</h1><div class="body">
+  <div class="marquee"><span>★ 歡迎光臨我的網站 ★ 本站正在申請 WeHelp 全端工程師訓練營 ★ 施工中 🚧 ★</span></div>
+  <div class="marquee second"><span>★ WeHelp 🙏 ★ 寫進度報告、認真 debug ★ WeHelp 💪 ★</span></div>
+
+  <p style="text-align:center"><strong>目標：想成為具備技術實作能力的 Product Manager ദ്ദി^._.^)</strong></p>
+  <p style="text-align:center">
+  <img src="me.jpg" alt="me" width="200" style="max-width:100%; border-radius:50%; border:3px solid; border-color:#808080 #fff #fff #808080;">
+</p>
+  <p style="text-align:center"><strong> Hi, I am Nai (5歲的me, 當時沒想過人生會開始學習網站開發)</strong></p> 
+
+</div></header>
+<div class="rainbow"></div>
+
+<main>
+<!-- 分頁籤：radio 記住目前選哪一個，label 是可以點的標籤 -->
+<input type="radio" name="tab" id="t1" checked>
+<input type="radio" name="tab" id="t2">
+<input type="radio" name="tab" id="t3">
+<input type="radio" name="tab" id="t4">
+<input type="radio" name="tab" id="t5">
+<input type="radio" name="tab" id="t6">
+<input type="radio" name="tab" id="t7">
+<div class="tabs"><label for="t1">自我介紹</label><label for="t2">技術背景</label><label for="t3">時間規劃</label><label for="t4">情緒管理</label><label for="t5">技術經驗心得</label><label for="t6">AI觀察</label><label for="t7">補充說明</label></div>
+
+<section id="q1">
+<h2>1. 個人簡介和申請動機</h2><div class="body">
+<p>我的學習背景橫跨心理學與人機互動（Human-Computer Interaction）。我曾取得國立成功大學心理學碩士學位，以及英國倫敦大學學院（UCL）人機互動碩士學位，並有 UX Research、Design Research 及 Product Management 的工作經驗。</p>
+<p>過去的工作主要圍繞著如何理解使用者需求、分析問題，以及透過設計與科技改善產品體驗。曾參與數位產品研究、AI 產品規劃及企業網站開發專案。目前擔任硬體公司跨國網站管理的 Product Manager，負責網站功能規劃、需求管理，以及與前後端工程師、設計師和行銷團隊協作。</p>
+<p>在目前的工作中，我經常需要與前後端工程師討論 CMS（內部網站的行銷系統管理）、API 串接、資料結構、前後端資料同步及網站架構等議題。這些經驗讓我逐漸發現，自己雖然能夠從產品與使用者的角度定義問題、規劃功能，卻缺乏親自實作及驗證技術解決方案的能力。</p>
+<p>有時候，當我提出一個網頁功能需求時，工程師會從系統架構、技術限制或維護成本的角度提出不同的考量，對沒有技術背景的我來說，有時在技術理解上與工程師有更多的溝通成本，也無法分辨工程師決策的好壞、或仰賴工程師來對需求方說明技術上的困境，這些討論讓我意識到，理解技術不只是為了更有效地溝通，更能幫助自己在工作上做出合理的產品決策，以及對Stakeholders溝通。</p>
+<p>因此，我希望透過 WeHelp 的訓練，從程式基礎開始，逐步建立前端、後端、資料庫及系統架構的完整概念，並具備實際開發與解決問題的能力。</p>
+<p><span class="jobexperieces">★★★ 短期的想法 ★★★</span></p>
+<p>我目前並不是希望完全離開 Product Management，目標放在希望自己能夠往一個具備技術實作能力的 Product Manager。未來不只能夠定義產品方向及理解使用者需求，也能更深入參與技術討論、評估開發方案。</span></p>
+<P>我認為這會是自己下一階段職涯發展中非常重要的一項能力。</p>
+</div></section>
+<div class="rainbow"></div>
+
+<section id="q2">
+<h2>2. 曾經學過哪些軟體工程相關技術？</h2><div class="body">
+<p>過去的職涯主要發展在 UX Research、Human-Computer Interaction 及 Product Management，因此並沒有接受過完整的軟體工程訓練，目前也幾乎沒有獨立撰寫程式及開發網站的經驗。
+不過，在過去的學習與工作中，我持續接觸軟體及網站開發相關的技術概念。過往都是透過線上課程來學習，包含YouTube 彭彭的課程、或哈佛大學：Computer Science 50公開課（超有趣）來學習等等。</p>
+<p>例如，目前負責企業網站管理時，經常需要與工程師討論：</p>
+<ul>
+  <li>HTML、CSS：了解網頁的基本結構、樣式及呈現方式。</li>
+  <li>API：理解前後端如何交換資料，以及不同系統之間的資料同步流程。</li>
+  <li>CMS：參與內容管理系統的功能規劃、欄位設計及資料管理邏輯。</li>
+  <li>Database：接觸資料表、資料關聯及產品資料結構等議題。</li>
+  <li>Website Architecture：了解 URL 架構、前後端分工、網站效能及快取機制。</li>
+  <li>SEO 與 Structured Data：接觸 Sitemap、Hreflang、Schema Markup 等技術應用。</li>
+</ul>
+<p><span class="jobexperieces">★★★ 工作案例分享 ★★★</span></p>
+<p>也在工作中協助過以下大型的專案：充電樁網站、商用網站的Solution（解決方案）頁面前台網頁後台功能建置（採用Headless架構）、AI翻譯功能（透過拆解HTML擷取出內容而進行翻譯）、大型官網產品SPEC跨系統串接(偏後端資料流程的專案)等等</p>
+<p>這些經驗讓我對網站系統的運作方式有一定程度的理解，但我也很清楚，理解工程師在做什麼，與自己能夠獨立完成開發，是兩件不同的事情。</p>
+<p>目前我評估下來，覺得最大的不足，就是缺乏系統性的學習，及開始真正動手寫程式、除錯及從頭建構系統的經驗。因此，我希望透過這次訓練，不再只是從產品需求的角度理解技術，而是能夠實際掌握程式開發的邏輯，建立完整且扎實的技術能力。</p>
+</div></section>
+<div class="rainbow"></div>
+
+<section id="q3">
+<h2>3. 如果參與訓練，會怎麼安排時間？</h2><div class="body">
+<p>目前我有全職工作，因此如果有機會參與訓練，我需要更有紀律地安排工作與學習時間。</p>
+<p>我初步規劃將平日晚上及週末作為固定學習時段，並將訓練營視為這半年最重要的個人學習目標。</p>
+<p>具體安排如下：</p>
+<h3>平日</h3>
+<ul>
+  <li>每週安排至少3個晚上，每次約 2 小時進行學習。</li>
+  <li>完成當週課程進度及指定練習。</li>
+  <li>記錄學習過程中遇到的問題，並主動尋找解決方法。</li>
+</ul>
+<h3>週末</h3>
+<ul>
+  <li>保留較完整的時間進行程式實作及專案開發。</li>
+  <li>回顧平日學習內容，釐清尚未理解的概念。</li>
+  <li>完成當週任務，並預習下一階段的內容。</li>
+</ul>
+<p>除了固定的學習時間，我也會利用平日零碎時間閱讀技術文件、整理筆記及研究遇到的問題。</p>
+<p>我知道程式學習不能只靠觀看教學或理解概念，必須透過大量實作才能真正掌握。因此，我會以完成實際功能及專案成果作為學習進度的主要檢核方式，而不是單純計算學習時數。</p>
+<p>另外，我也理解訓練營的學習強度不低，全職工作與課程之間可能會產生時間上的衝突。因此，我會事先與工作安排協調，盡可能降低額外工作及非必要活動的時間，並定期檢視自己的學習進度。</p>
+<p>我希望自己不只是完成課程，而是真正具備持續學習及獨立解決問題的能力。</p>
+<p><span class="jobexperieces">★★★ 週一會議時間 ★★★</span></p>
+<p>如果為週一固定的會議，除了希望不要下午1:00-17:00以外，若固定為上午仍可以參加<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+</body>
+</html></p>
+</div></section>
+<div class="rainbow"></div>
+
+<section id="q4">
+<h2>4. 分享一件負面情緒經歷，如何處理？</h2><div class="body">
+<p>在目前的 PM 工作中，我曾經面對過多個專案同時進行、需求不斷變動，以及工程資源有限的情況。</p>
+<p>由於 PM 需要協調不同部門，當需求、時程及技術限制無法取得平衡時，經常需要在不同立場之間溝通，也必須面對進度不如預期的壓力。</p>
+<p>過去我比較容易因為事情沒有按照預期發展，而感到焦慮及挫折。有時候會反覆思考是不是自己沒有溝通清楚，或是還有什麼事情沒有處理好。</p>
+<p>後來我逐漸學會調整自己的處理方式。</p>
+<p>首先，我會把問題具體化，將目前的狀況、已知限制及尚未解決的事項整理出來，而不是一直停留在焦慮的情緒中。</p>
+<p>接著，我會區分哪些事情是自己可以控制的，哪些需要其他人的協助，並重新確認優先順序，將複雜的問題拆解成可以逐步處理的小任務。</p>
+<p>另外，我也學習接受事情不一定能夠完全按照自己的期待發展。有些問題需要時間，有些事情則需要透過多次溝通及嘗試才能找到解決方式。</p>
+<p>這些經驗讓我了解到，面對挫折時，與其急著得到答案，不如先保持冷靜、釐清問題，再透過具體行動逐步解決。</p>
+<p>我認為這樣的能力對學習程式也很重要。當程式出現錯誤或遇到無法理解的問題時，我希望自己能夠保持耐心，透過閱讀文件、分析錯誤訊息及反覆測試來找到答案，而不是因為一時無法解決就放棄。</p>
+</div></section>
+<div class="rainbow"></div>
+
+<section id="q5">
+<h2>5. 分享一個申請網頁開發的技術心得？</h2><div class="body">
+<p>過去我的工作經驗主要是從產品及需求的角度參與網站開發，這次為了申請 WeHelp，我也開始重新思考自己與技術之間的關係。</p>
+<p>以前在工作中，當我需要規劃一個網頁功能時，通常會先思考使用者需要什麼、頁面應該如何呈現，以及不同功能之間的操作流程。</p>
+<p>但從實際開發的角度來看，這些想法都必須透過程式碼才能實現。</p>
+<p><span class="jobexperieces">★★★ 工作案例分享 ★★★</span></p>
+<P> 最近在協助公司開發一個硬體產品比較（Product Comparison）的網頁功能時，我遇到一個讓我印象深刻的案例。</p>
+<p>這個功能主要是讓使用者能夠選擇不同的硬體產品，並比較各項規格（SPEC），例如處理器、記憶體、顯示卡等資訊，協助使用者了解不同產品之間的差異。</p>
+<p>在討論操作流程時，我與工程師對於 Compare 功能的理解出現了一些差異。</p>
+<p>工程師是從系統元件（Component）的角度思考，認為既然這是一個比較功能，畫面上就應該始終維持至少兩個產品，因此在操作過程中，使用者不能先移除其中一個產品，讓比較清單只剩下一個，再選擇其他產品加入。</p>
+<p>這讓我開始意識到，過去自己在產品規劃時，雖然能夠描述想要的功能及使用者體驗，但其實並沒有真正理解這些功能是如何被實現的。</p>
+<p>但我從使用者體驗的角度思考，認為使用者可能會希望先移除目前不想比較的產品，再尋找其他產品加入比較。如果系統強制要求畫面上必須同時存在兩個產品，反而會限制使用者的操作彈性。</p>
+<p>這個討論讓我開始思考，同一個功能在產品設計與技術實作上，工程師對於功能的邊界處理，可能存在不同的理解方式。</p>
+<p>目前我的程式實作經驗仍然有限，因此這次申請網頁的製作，也是我開始將過去的產品思維轉化為實際程式能力的一個起點。</p>
+<p>我希望透過這次訓練，從理解網頁的基本結構開始，逐步學會如何將想法轉換成真正能夠運作的產品。</p>
+</div></section>
+<div class="rainbow"></div>
+
+<section id="q6">
+<h2>6. 如何看待 AI 對軟體工程師的影響？</h2><div class="body">
+<p>最近在參與公司某一網站建置專案的過程中，我對 AI 如何改變軟體工程師的工作方式，有了非常直接的觀察。</p>
+<p>過去我對工程師的理解，是需要花大量時間閱讀程式碼、理解系統架構，再親自撰寫前端及後端程式。但在這次專案中，我發現工程師的工作模式已經有很大的改變。</p>
+<p>現在，工程師不一定會親自逐行撰寫或閱讀所有程式碼，而是透過 AI 協助完成前端、後端的開發，甚至讓 AI 直接理解需求、分析現有程式及執行修改。部分情況下，工程師甚至不需要先理解 AI 使用的每一個 API 或程式細節，就能先透過 AI 完成開發，再針對產出結果進行檢查與調整。</p>
+<p>這讓我觀察到，工程師的工作重心似乎正在轉變。</p>
+<p>相較於過去大量投入在程式碼撰寫，現在工程師需要花更多心力處理 AI 產出程式碼後的問題，例如不同功能之間的整合、例外情況、系統邊界、程式碼品質，以及後續的維運與管理。換句話說，如何確保 AI 產出的程式能夠在真實環境中穩定運作，可能比單純產生程式碼更加重要。</p>
+<p>另外，我也觀察到 AI 正在改變軟體開發的驗收方式。</p>
+<p>過去網站開發完成後，往往需要人工逐一檢查不同頁面的畫面、版型及操作是否符合設計稿。但現在也可以透過 AI 協助掃描大量網頁畫面、比對版面差異，甚至找出可能的 UI 問題。這讓原本需要投入大量人工的驗收工作，有機會變得更加自動化。</p>
+<p>更有趣的是，這種改變也正在降低不同職能參與開發的門檻。在這個專案中，我甚至觀察到原本主要負責 HTML 與網頁設計的設計師，也開始對直接參與專案開發產生興趣。</p>
+<p>這些現象讓我開始思考：當 AI 逐漸降低程式開發的技術門檻，我認為未來軟體工程師的程式碼撰寫能力仍然重要，但可能不再是唯一的競爭力。更重要的是理解系統如何運作、如何定義問題、如何判斷 AI 產出的結果是否正確，以及如何處理 AI 無法預期的例外情況。</p>
+<p>尤其當 AI 可以快速產生大量程式碼時，如果使用者本身缺乏足夠的技術知識，就很難判斷這些程式是否真的符合需求，或是隱藏了什麼風險。</p>
+<p>這也是我想參加 WeHelp 的原因之一。</p>
+<p>我希望能夠透過系統性的學習，建立真正的程式基礎及技術理解能力。未來即使使用 AI 協助開發，也能夠理解它產出的程式碼、判斷實作方式是否合理，並且在遇到問題時知道如何分析及解決。</p>
+<p>對我而言，AI 不只是讓開發變得更快的工具，也正在重新定義產品、設計與工程之間的合作方式。我希望自己能夠具備跨越這些領域的能力，而不是只停留在使用 AI 提出需求的角色。</p>
+</div></section>
+<div class="rainbow"></div>
+
+<section id="q7">
+<h2>7. 其他想要對我們說的事情？</h2><div class="body">
+<p>我的學習背景橫跨 Psychology、Human-Computer Interaction（HCI）及 Product Management。回顧過去的學習與工作經驗，我發現自己一直對人與科技之間的關係，以及如何透過技術創造更好的產品體驗感到興趣。</p>
+<p>從 Psychology 出發，我開始理解人的行為、認知與需求；進入 HCI 領域後，我開始思考如何將這些理解轉化為更好的互動與產品設計。後來進入職場，從事 UX Research 及 Product Management，則讓我有機會真正參與產品從需求、設計到開發的過程。</p>
+<p>有趣的是，過去在學習 HCI 時，我一直以為自己會比較喜歡 Frontend Development，因為前端是最直接與使用者接觸的部分，可以將設計與互動轉化成實際的畫面與體驗。</p>
+<p>但開始工作後，隨著接觸更多網站開發專案，我逐漸發現自己對 Backend 的資料邏輯、資料結構、API 串接，以及不同系統之間如何運作也非常感興趣。</p>
+<p>例如，在規劃網站功能時，我不再只關注使用者最後看到什麼畫面，也會開始好奇：這些資料是從哪裡來的？不同資料之間如何建立關聯？前後端如何交換資訊？一個看似簡單的功能，背後需要什麼樣的系統邏輯才能運作？</p>
+<p>這些問題讓我意識到，自己感興趣的不只是前端或後端其中一個部分，而是想理解一個完整產品從使用者介面到背後系統的運作方式。</p>
+<p>因此，與其急著選擇 Frontend 或 Backend 作為學習方向，我認為自己現階段更需要的是一次完整的 Full-stack 訓練，建立從前端、後端到資料庫及系統架構的整體理解。</p>
+<p>我知道自己並不是典型的軟體工程背景，目前也幾乎沒有實際的程式開發經驗。從基礎開始學習，勢必需要投入大量時間與練習，尤其在維持全職工作的情況下，更需要高度的自律與時間管理。</p>
+<p>但我也正因為過去已經從不同領域累積了一些經驗，更清楚知道自己為什麼想學習這些技術。</p>
+<p>我希望未來能成為一個不只理解使用者、不只懂得規劃產品，也能真正理解技術如何運作，並具備實際開發與驗證想法能力的 Product Manager。</p>
+</div></section>
+<div class="rainbow"></div>
+</main>
+
+<footer>您是第 <span style="display:inline-block;background:#000;color:#0f0;font-family:monospace;letter-spacing:3px;padding:0 .4rem">000001</span> 位訪客<br>最佳瀏覽解析度 800×600</footer>
+</body>
+</html>
